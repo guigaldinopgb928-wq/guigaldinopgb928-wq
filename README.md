@@ -1,6 +1,6 @@
-### Desenvolvedor Full Stack · React, TypeScript e Node
+## Guilherme Henrique · Desenvolvedor Full Stack
 
-Construo produtos web e mobile para negócios reais: sites com painel para o próprio cliente editar, e-commerce com pagamento online, SaaS e agentes com IA, CRMs e apps. Cuido do produto do começo ao fim, da regra de negócio até a publicação.
+**React, TypeScript e Node.** Construo produtos web e mobile para negócios reais: sites com painel para o próprio cliente editar, e-commerce com pagamento online, SaaS e agentes com IA, CRMs e apps. Cuido do produto do começo ao fim, da regra de negócio até a publicação.
 
 Estou aberto a oportunidades como desenvolvedor full stack.
 
@@ -11,28 +11,37 @@ Estou aberto a oportunidades como desenvolvedor full stack.
 | Projeto | Problema que resolve | Stack |
 | --- | --- | --- |
 | [**Comunidade Transbordo**](https://github.com/guigaldinopgb928-wq/comunidade-transbordo) · [no ar](https://comunidade-transbordo.vercel.app) | Site de uma comunidade de eventos (cliente real) com editor visual próprio: a organizadora edita textos, imagens e links sozinha e acompanha os cliques para a compra do ingresso | React 19 · TypeScript · Cloudflare Workers + D1 · Next.js na Vercel |
+| [**Trevor Store**](https://github.com/guigaldinopgb928-wq/site-trevor-store) · [no ar](https://trevor-store-flax.vercel.app/conheca.html) | Site, catálogo e área do lojista de uma loja de moda (cliente real): o dono troca fotos, preços e campanhas sozinho e recebe um relatório diário de acessos | JavaScript · Node · Vercel Functions, Blob e Cron |
+| [**Escudo Digital**](https://github.com/guigaldinopgb928-wq/escudo-digital) | App de proteção e apoio contra o vício em pornografia: filtro de conteúdo nativo, limite de redes sociais, apoio imediato e família com consentimento | Expo · React Native · tRPC · Drizzle · Supabase · Kotlin · Swift |
 | [**PropScale**](https://github.com/guigaldinopgb928-wq/propscale) | SaaS com IA para corretores de imóveis: cria conteúdo e anúncios, analisa conversas e tem painel administrativo com auditoria | React · TypeScript · tRPC · Node · MySQL · Capacitor |
-| [**Sólido**](https://github.com/guigaldinopgb928-wq/solido) | App de apoio contra recaídas: modo de apoio imediato, rotina diária, pareamento familiar por e-mail e bloqueio nativo de conteúdo | Expo · React Native · tRPC · Drizzle · Supabase · Kotlin |
 | [**eCompany CRM**](https://github.com/guigaldinopgb928-wq/ecompany-crm) | CRM multiempresa para agências de marketing, com funil de vendas, portal do cliente e permissões por função | Next.js 16 · TypeScript · Prisma · Playwright |
 | [**TJ-SP Study**](https://github.com/guigaldinopgb928-wq/tjsp-study) | Plataforma de estudo para concurso com simulados, caderno de erros, revisão espaçada e tutor de IA | Next.js 15 · TypeScript · MySQL · OpenAI |
-| [**MONVER**](https://github.com/guigaldinopgb928-wq/monver-ecommerce) | E-commerce com carrinho, checkout Mercado Pago com webhook, infoproduto e painel administrativo | PHP · MySQL · PDO · Tailwind · GSAP |
+| **Monver** · [PHP](https://github.com/guigaldinopgb928-wq/monver-ecommerce) · [Shopify](https://github.com/guigaldinopgb928-wq/monver-loja-shopify) | A mesma loja de moda em duas arquiteturas: e-commerce completo com checkout Mercado Pago e painel próprio, e vitrine headless com catálogo e checkout na Shopify | PHP · MySQL · React 19 · TanStack Start · Shopify Storefront API |
+
+#### Sites para clientes
+
+| Site | O que é | Stack |
+| --- | --- | --- |
+| [**CFP Construtora**](https://github.com/guigaldinopgb928-wq/site-cfp-construtora) · [no ar](https://cfpconstrutora.com) | Site institucional de construtora, com portfólio de obras e orçamento pelo WhatsApp | HTML · CSS · JavaScript |
+| [**Tatiane Imóveis**](https://github.com/guigaldinopgb928-wq/site-tatiane-imoveis) · [no ar](https://corretoratatiane.netlify.app) | Site de corretora com busca, filtros por tipo de imóvel e galeria | HTML · CSS · JavaScript · Netlify |
+| [**Paulo Ferrari Advocacia**](https://github.com/guigaldinopgb928-wq/site-paulo-ferrari-advocacia) · [no ar](https://guigaldinopgb928-wq.github.io/site-paulo-ferrari-advocacia/) | Landing page de um escritório de advocacia | HTML · CSS · JavaScript |
+| [**Juli Modas**](https://github.com/guigaldinopgb928-wq/site-juli-modas) | Vitrine para loja de moda feminina, com vídeo e contato pelo WhatsApp | React · TypeScript · Tailwind · GSAP |
 
 #### Outros projetos
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
+| [**Éther Nº 01**](https://github.com/guigaldinopgb928-wq/ether-parfum) · [no ar](https://ether-parfum.vercel.app) | Página de perfume em seis capítulos animados pela rolagem, com frasco em 3D | Three.js · WebGL 2 |
+| [**Cardápio de hamburgueria**](https://github.com/guigaldinopgb928-wq/cardapio-hamburgueria) | Cardápio online em que o lanche se monta com a rolagem, com carrinho e pedido pelo WhatsApp | JavaScript · Canvas |
 | [**Agente de WhatsApp para imobiliárias**](https://github.com/guigaldinopgb928-wq/agente-whatsapp-imobiliaria) | Atende pelo WhatsApp, qualifica o lead e avisa o corretor | Node.js · WhatsApp Cloud API · OpenAI |
 | [**Prospect Intelligence**](https://github.com/guigaldinopgb928-wq/ecompany-prospect-intelligence) | Prospecção B2B com estimativa de custo e pontuação de leads | Next.js · TypeScript · Prisma |
-| [**Tour 3D do imóvel**](https://github.com/guigaldinopgb928-wq/tour-3d-imovel) · [no ar](https://guigaldinopgb928-wq.github.io/tour-3d-imovel/) | Visita a uma casa em 3D no navegador, com controles de jogo | Three.js · Vite |
-| [**Site Juli Modas**](https://github.com/guigaldinopgb928-wq/site-juli-modas) | Site com vitrine para uma loja de moda, com contato pelo WhatsApp | React · TypeScript · Tailwind · GSAP |
-| [**Site Paulo Ferrari Advocacia**](https://github.com/guigaldinopgb928-wq/site-paulo-ferrari-advocacia) · [no ar](https://guigaldinopgb928-wq.github.io/site-paulo-ferrari-advocacia/) | Landing page de um escritório de advocacia (cliente real) | HTML · CSS · JavaScript |
 
 #### Tecnologias
 
-- **Front-end:** React, Next.js, TypeScript, Tailwind CSS, HTML, CSS e JavaScript, Three.js
-- **Mobile:** React Native com Expo, Capacitor, Kotlin (módulo nativo)
-- **Back-end:** Node.js, Express, tRPC, PHP
-- **Dados:** MySQL, PostgreSQL, Prisma, Drizzle ORM, Supabase, Cloudflare D1
-- **Integrações:** Mercado Pago, WhatsApp Cloud API, OpenAI, Brevo (e-mail)
-- **Qualidade:** Vitest, Playwright, node:test
-- **Publicação:** Vercel, Cloudflare Workers, GitHub Pages, Docker
+- **Front-end:** React, Next.js, TanStack Start, TypeScript, Tailwind CSS, HTML, CSS e JavaScript, Three.js
+- **Mobile:** React Native com Expo, Capacitor, Kotlin e Swift (módulos nativos)
+- **Back-end:** Node.js, Express, tRPC, PHP, Vercel Functions, Cloudflare Workers
+- **Dados:** MySQL, PostgreSQL, Prisma, Drizzle ORM, Supabase, Cloudflare D1, Vercel Blob
+- **Integrações:** Shopify Storefront API, Mercado Pago, WhatsApp Cloud API, OpenAI, Brevo (e-mail)
+- **Qualidade:** Vitest, Playwright, JUnit, node:test
+- **Publicação:** Vercel, Netlify, Cloudflare Workers, GitHub Pages, Docker
