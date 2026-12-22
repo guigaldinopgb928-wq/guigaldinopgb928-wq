@@ -1,6 +1,8 @@
 ## Guilherme Henrique · Desenvolvedor Full Stack
 
-**React, TypeScript e Node.** Construo produtos web e mobile para negócios reais: sites com painel para o próprio cliente editar, e-commerce com pagamento online, SaaS e agentes com IA, CRMs e apps. Cuido do produto do começo ao fim, da regra de negócio até a publicação.
+**React, TypeScript, Node.js e React Native.** Construo produtos web e mobile para negócios reais: sites com painel para o próprio cliente editar, e-commerce com pagamento online, SaaS e agentes com IA, CRMs e apps. Cuido do produto do começo ao fim, da regra de negócio até a publicação.
+
+**Estudo inteligência artificial todos os dias** e levo o que aprendo para os projetos: agentes que atendem pelo WhatsApp, tutor que responde a partir dos materiais do aluno, assistentes com consentimento e limite de uso. Também uso IA no próprio desenvolvimento, com revisão e testes antes de publicar.
 
 Estou aberto a oportunidades como desenvolvedor full stack.
 
@@ -38,10 +40,16 @@ Estou aberto a oportunidades como desenvolvedor full stack.
 
 #### Tecnologias
 
-- **Front-end:** React, Next.js, TanStack Start, TypeScript, Tailwind CSS, HTML, CSS e JavaScript, Three.js
-- **Mobile:** React Native com Expo, Capacitor, Kotlin e Swift (módulos nativos)
-- **Back-end:** Node.js, Express, tRPC, PHP, Vercel Functions, Cloudflare Workers
-- **Dados:** MySQL, PostgreSQL, Prisma, Drizzle ORM, Supabase, Cloudflare D1, Vercel Blob
-- **Integrações:** Shopify Storefront API, Mercado Pago, WhatsApp Cloud API, OpenAI, Brevo (e-mail)
-- **Qualidade:** Vitest, Playwright, JUnit, node:test
-- **Publicação:** Vercel, Netlify, Cloudflare Workers, GitHub Pages, Docker
+- **Linguagens:** TypeScript, JavaScript, PHP, SQL, HTML e CSS; Kotlin e Swift em módulos nativos
+- **Front-end:** React, Next.js, TanStack Start, Tailwind CSS, GSAP, Three.js e WebGL
+- **Mobile:** React Native com Expo, Capacitor
+- **Back-end:** Node.js, Express, tRPC, APIs REST, PHP, Vercel Functions, Cloudflare Workers
+- **Dados:** MySQL, PostgreSQL, Supabase, Prisma, Drizzle ORM, Cloudflare D1, Vercel Blob
+- **Inteligência artificial:** API da OpenAI, agentes com base de conhecimento editável, respostas a partir de documentos próprios, consentimento e limite de uso por conta; desenvolvimento assistido por IA (Claude Code e Codex)
+- **Integrações:** Shopify Storefront API, Mercado Pago com webhooks, WhatsApp Cloud API, Brevo e SMTP
+- **Qualidade e segurança:** Vitest, Playwright, JUnit; política de conteúdo (CSP), senhas com hash, LGPD
+- **Publicação:** Git, Vercel, Netlify, Cloudflare, GitHub Pages, Docker
+
+#### Idiomas
+
+Português (nativo) · Inglês (leitura de documentação técnica)
