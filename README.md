@@ -15,6 +15,7 @@ Estou aberto a oportunidades como desenvolvedor full stack.
 | [**Comunidade Transbordo**](https://github.com/guigaldinopgb928-wq/comunidade-transbordo) · [no ar](https://comunidade-transbordo.vercel.app) | Site de uma comunidade de eventos (cliente real) com editor visual próprio: a organizadora edita textos, imagens e links sozinha e acompanha os cliques para a compra do ingresso | React 19 · TypeScript · Cloudflare Workers + D1 · Next.js na Vercel |
 | [**Trevor Store**](https://github.com/guigaldinopgb928-wq/site-trevor-store) · [no ar](https://trevor-store-flax.vercel.app/conheca.html) | Site, catálogo e área do lojista de uma loja de moda (cliente real): o dono troca fotos, preços e campanhas sozinho e recebe um relatório diário de acessos | JavaScript · Node · Vercel Functions, Blob e Cron |
 | [**Escudo Digital**](https://github.com/guigaldinopgb928-wq/escudo-digital) | App de proteção e apoio contra o vício em pornografia: filtro de conteúdo nativo, limite de redes sociais, apoio imediato e família com consentimento | Expo · React Native · tRPC · Drizzle · Supabase · Kotlin · Swift |
+| [**Retail Automation**](https://github.com/guigaldinopgb928-wq/ecompany-retail-automation) | Agente desktop que faz a entrada de notas fiscais de fornecedores em supermercados: lê o XML da NF-e, confere, calcula custos e lança no sistema da loja com aprovação e auditoria | C# · .NET 10 · WPF · SQLite · xUnit · FlaUI |
 | [**PropScale**](https://github.com/guigaldinopgb928-wq/propscale) | SaaS com IA para corretores de imóveis: cria conteúdo e anúncios, analisa conversas e tem painel administrativo com auditoria | React · TypeScript · tRPC · Node · MySQL · Capacitor |
 | [**eCompany CRM**](https://github.com/guigaldinopgb928-wq/ecompany-crm) | CRM multiempresa para agências de marketing, com funil de vendas, portal do cliente e permissões por função | Next.js 16 · TypeScript · Prisma · Playwright |
 | [**TJ-SP Study**](https://github.com/guigaldinopgb928-wq/tjsp-study) | Plataforma de estudo para concurso com simulados, caderno de erros, revisão espaçada e tutor de IA | Next.js 15 · TypeScript · MySQL · OpenAI |
@@ -40,14 +41,15 @@ Estou aberto a oportunidades como desenvolvedor full stack.
 
 #### Tecnologias
 
-- **Linguagens:** TypeScript, JavaScript, PHP, SQL, HTML e CSS; Kotlin e Swift em módulos nativos
+- **Linguagens:** TypeScript, JavaScript, C#, PHP, SQL, HTML e CSS; Kotlin e Swift em módulos nativos
 - **Front-end:** React, Next.js, TanStack Start, Tailwind CSS, GSAP, Three.js e WebGL
 - **Mobile:** React Native com Expo, Capacitor
 - **Back-end:** Node.js, Express, tRPC, APIs REST, PHP, Vercel Functions, Cloudflare Workers
 - **Dados:** MySQL, PostgreSQL, Supabase, Prisma, Drizzle ORM, Cloudflare D1, Vercel Blob
 - **Inteligência artificial:** API da OpenAI, agentes com base de conhecimento editável, respostas a partir de documentos próprios, consentimento e limite de uso por conta; desenvolvimento assistido por IA (Claude Code e Codex)
 - **Integrações:** Shopify Storefront API, Mercado Pago com webhooks, WhatsApp Cloud API, Brevo e SMTP
-- **Qualidade e segurança:** Vitest, Playwright, JUnit; política de conteúdo (CSP), senhas com hash, LGPD
+- **Desktop:** .NET 10 com WPF, automação de telas no Windows (UI Automation)
+- **Qualidade e segurança:** Vitest, Playwright, JUnit, xUnit; política de conteúdo (CSP), senhas com hash, LGPD
 - **Publicação:** Git, Vercel, Netlify, Cloudflare, GitHub Pages, Docker
 
 #### Idiomas
