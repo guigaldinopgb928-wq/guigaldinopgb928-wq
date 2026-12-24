@@ -12,6 +12,7 @@ Estou aberto a oportunidades como desenvolvedor full stack.
 
 | Projeto | Problema que resolve | Stack |
 | --- | --- | --- |
+| [**E‑Company 360**](https://github.com/guigaldinopgb928-wq/ecompany-360) · [demonstração](https://ecompany-360.vercel.app) | Painel de gestão para e-commerce e varejo: estoque e NF-e, vendas do site, anúncios, lucro, reforma tributária de 2027, WhatsApp, atendimento e automações, com níveis de acesso por plano e cargo | React · TypeScript · Vite · Vercel Functions · Claude API · Vitest |
 | [**Comunidade Transbordo**](https://github.com/guigaldinopgb928-wq/comunidade-transbordo) · [no ar](https://comunidade-transbordo.vercel.app) | Site de uma comunidade de eventos (cliente real) com editor visual próprio: a organizadora edita textos, imagens e links sozinha e acompanha os cliques para a compra do ingresso | React 19 · TypeScript · Cloudflare Workers + D1 · Next.js na Vercel |
 | [**Trevor Store**](https://github.com/guigaldinopgb928-wq/site-trevor-store) · [no ar](https://trevor-store-flax.vercel.app/conheca.html) | Site, catálogo e área do lojista de uma loja de moda (cliente real): o dono troca fotos, preços e campanhas sozinho e recebe um relatório diário de acessos | JavaScript · Node · Vercel Functions, Blob e Cron |
 | [**Escudo Digital**](https://github.com/guigaldinopgb928-wq/escudo-digital) | App de proteção e apoio contra o vício em pornografia: filtro de conteúdo nativo, limite de redes sociais, apoio imediato e família com consentimento | Expo · React Native · tRPC · Drizzle · Supabase · Kotlin · Swift |
@@ -46,7 +47,7 @@ Estou aberto a oportunidades como desenvolvedor full stack.
 - **Mobile:** React Native com Expo, Capacitor
 - **Back-end:** Node.js, Express, tRPC, APIs REST, PHP, Vercel Functions, Cloudflare Workers
 - **Dados:** MySQL, PostgreSQL, Supabase, Prisma, Drizzle ORM, Cloudflare D1, Vercel Blob
-- **Inteligência artificial:** API da OpenAI, agentes com base de conhecimento editável, respostas a partir de documentos próprios, consentimento e limite de uso por conta; desenvolvimento assistido por IA (Claude Code e Codex)
+- **Inteligência artificial:** APIs da OpenAI e da Anthropic (Claude), agentes com base de conhecimento editável, respostas a partir de documentos próprios, consentimento e limite de uso por conta; desenvolvimento assistido por IA (Claude Code e Codex)
 - **Integrações:** Shopify Storefront API, Mercado Pago com webhooks, WhatsApp Cloud API, Brevo e SMTP
 - **Desktop:** .NET 10 com WPF, automação de telas no Windows (UI Automation)
 - **Qualidade e segurança:** Vitest, Playwright, JUnit, xUnit; política de conteúdo (CSP), senhas com hash, LGPD
